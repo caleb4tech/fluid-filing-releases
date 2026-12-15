@@ -45,7 +45,7 @@ correspondence for a job.
    | Installer | Choose it if… |
    |---|---|
    | **FluidFiling.msi** | You have administrator rights on your PC. Installs for everyone who uses the PC. *(Recommended)* |
-   | **FluidFiling-JustForMe.msi** | You don't have administrator rights. Installs for your Windows account only. |
+   | **FluidFiling_JustForMe.msi** | You don't have administrator rights. Installs for your Windows account only. |
 
 2. Close Outlook, double-click the installer and follow the steps.
    - If Windows says **"Windows protected your PC"**, click **More info**, then **Run anyway**.
